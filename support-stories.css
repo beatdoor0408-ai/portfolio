@@ -1,0 +1,39 @@
+.next-stories{display:grid;grid-template-columns:1fr 1fr;margin:clamp(18px,3vw,48px) auto 0;font-family:"Portfolio Manrope",Manrope,Arial,sans-serif;scroll-margin-top:76px}
+.next-stories>a,.support-banner{position:relative;isolation:isolate;display:flex;align-items:end;padding:clamp(28px,4.8vw,72px);min-height:clamp(265px,27vw,415px);text-decoration:none}
+.practice-entry,.support-banner{color:white;background:#21191c url("assets/ss-live.jpg") center 49%/cover no-repeat}
+.practice-entry::before,.support-banner::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(95deg,#160d12ef 0%,#1b0b1470 65%,#150e1322 100%)}
+.next-stories .reflection-entry{background:#f2a76c;color:#261d18}
+.next-stories h2,.support-banner h1{font-size:clamp(37px,4.6vw,76px);font-weight:800;letter-spacing:-.065em;line-height:.98;margin:0}
+.next-stories p{margin:15px 0 0;font-size:clamp(15px,1.35vw,20px)}
+.next-stories>a>span{position:absolute;top:clamp(20px,3vw,43px);right:clamp(22px,3vw,45px);font:32px/1 Arial,sans-serif}
+.next-stories>a:focus-visible{outline:4px solid currentColor;outline-offset:-8px}
+.support-banner{min-height:clamp(330px,34vw,500px);padding:5vw;background-position:50% 45%}.support-banner h1{font-size:clamp(54px,8vw,126px)}
+.support-story .studio-spread,.support-story .venue-spread,.support-story .programming-spread,.support-story .reflection-spread,.support-story .music-films{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(22px,4vw,60px);margin-top:26px}
+.support-story .studio-spread .award-photo{align-self:start;background:#f6f3ef;padding:clamp(16px,2.2vw,30px)}
+.support-story .award-photo img{height:clamp(300px,29vw,450px);width:100%;object-fit:contain}
+.support-story .award-photo figcaption b,.support-story .music-films figcaption{font-weight:750;color:#231e19;font-size:18px}
+.studio-stat{display:flex;align-items:baseline;gap:14px;margin-top:20px}.studio-stat strong,.support-story .ticket>strong{font-size:clamp(46px,5.3vw,80px);line-height:1.05;letter-spacing:-.065em;color:#bf4a0b}
+.studio-stat span,.support-story .unit{font-size:clamp(17px,1.55vw,22px);font-weight:650}
+.support-story .smaller-shows section+section{margin-top:23px;border-top:1px solid #ded7ce;padding-top:18px}
+.support-story .smaller-shows img{display:block;width:100%;height:auto;aspect-ratio:2.4;object-fit:cover}
+.support-story .practice-label,.support-story .reflection-section-name{color:#954018;font-size:13px;line-height:1.5;font-weight:750;text-transform:uppercase;letter-spacing:.07em}
+.support-story .practice-label+h3{margin-top:5px}.support-story .smaller-shows h3,.support-story .smaller-shows p{margin-bottom:6px}
+.support-story .music-films,.support-story .programming-spread,.support-story .reflection-spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+.support-story .music-films{gap:clamp(12px,2vw,28px)}.music-films video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#161516;object-fit:contain}
+.music-films figcaption{display:flex;justify-content:space-between;align-items:baseline}.music-films figcaption span{font-weight:500;color:#675e55;font-size:15px}
+.support-story .interview-set{width:100%;height:auto;max-height:310px;object-fit:cover;display:block;margin-bottom:14px}
+.support-story .film-note,.support-story .proposal{border-left:2px solid #dd782e;padding-left:clamp(16px,2.3vw,32px)}
+.support-story .programming-spread h3:first-child{margin-top:0}.support-story .tree-heading{font-weight:700;margin-top:20px}
+.support-story .tree{list-style:none;padding:0;margin:10px 0 20px;border-top:1px solid #d8cfc5}.tree li{border-bottom:1px solid #d8cfc5;padding:10px 0;display:grid;gap:5px}.tree span{color:#594f47}
+.support-story .reflection-section-name{margin:0}.support-story .reflection-spread{margin-top:20px}
+.support-story .reflection-spread h2{font-size:clamp(38px,4.1vw,67px)}.support-story .reflection-spread h2 em{font:inherit;color:#bf4a0b}
+.reflection-spread .right section{border-top:1px solid #d4cbc2;padding:15px 0}.reflection-spread .right section:first-child{padding-top:0;border:0}.reflection-spread .right h3{margin:5px 0}.reflection-spread .handoff{font-size:15px;line-height:1.45}
+.support-story .ticket{padding:20px 24px;background:#f5f1ec;margin:24px 0}.ticket .unit{margin-left:8px}.ticket .gauge{display:flex;gap:4px;height:10px;margin:15px 0 8px}.ticket .gauge i{flex:1;background:#cec6bd}.ticket .gauge .sold{background:#d9651c}.ticket .labels{display:flex;justify-content:space-between;font-size:14px}.support-story .ticket .eq{border-top:1px solid #d7cdc3;padding-top:12px;font-size:15px}
+@media(max-width:760px){
+ .next-stories,.support-story .studio-spread,.support-story .venue-spread,.support-story .music-films,.support-story .programming-spread,.support-story .reflection-spread{grid-template-columns:1fr}
+ .next-stories>a{min-height:223px}.support-banner{padding:7vw}.support-story .award-photo img{height:330px}
+ .support-story .film-note,.support-story .proposal{border-left:none;border-top:1px solid #d8cfc5;padding:15px 0 0}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ .next-stories>a>span{transition:transform .25s ease}.next-stories>a:hover>span{transform:translate(3px,-3px)}
+}

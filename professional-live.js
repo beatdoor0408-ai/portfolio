@@ -11,7 +11,7 @@
   </div>
   <div class="bridge-intro">
    <h2>What travels from<br><em>one show to the next.</em></h2>
-   <p>Qingzhou and Montreux differed in scale, audience and organisational setting. Across both, the work came back to the same task: keeping artistic intent and operational reality in the same conversation.</p>
+   <p>Light Ark and Montreux differed in scale, audience and organisational setting. Across both, the work came back to the same task: keeping artistic intent and operational reality in the same conversation.</p>
   </div>
   <div class="bridge-logic">
    <article>
@@ -34,9 +34,9 @@
    </article>
   </div>
   <div class="bridge-out">
-   <p>The supporting work below shows where these habits were developed: student leadership, concert production, media making, venue programmes and visual storytelling.</p>
+   <p>The supporting work shows where these habits were developed: student leadership, concert production, media making, venue programmes and visual storytelling.</p>
    <span>Case studies → transferable practice</span>
   </div>`;
 
- support.before(section);
+ support.after(section);
 })();
