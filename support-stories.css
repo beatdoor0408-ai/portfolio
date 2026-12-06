@@ -37,23 +37,3 @@
 @media(prefers-reduced-motion:no-preference) and (hover:hover){
  .next-stories>a>span{transition:transform .25s ease}.next-stories>a:hover>span{transform:translate(3px,-3px)}
 }
-.music-films .film-seek {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: #4d453e;
-}
-.film-seek input {
-  flex: 1;
-  min-width: 0;
-  height: 32px;
-  margin: 0;
-  cursor: pointer;
-  touch-action: pan-y;
-  accent-color: #ba4700;
-}
-.film-seek span {
-  min-width: 4ch;
-  text-align: right;
-  font: 14px/1.2 monospace;
-}
