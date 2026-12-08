@@ -1,42 +1,19 @@
-const films = document.querySelectorAll('.music-films video');
+const launches = document.querySelectorAll('.music-films .film-launch');
+let activePlayer;
 
-function setupFilm(video) {
-  let started = false;
-
-  function start() {
-    if (started) return;
-    started = true;
-    const playlist = video.dataset.playlist;
-    if (video.canPlayType('application/vnd.apple.mpegurl')) {
-      video.src = playlist;
-      video.preload = 'metadata';
-      video.load();
-    } else if (window.Hls && Hls.isSupported()) {
-      const player = new Hls({ maxBufferLength: 10, maxMaxBufferLength: 18 });
-      player.loadSource(playlist);
-      player.attachMedia(video);
-    } else {
-      video.preload = 'metadata';
-      video.load();
-    }
-  }
-
-  video.addEventListener('play', () => {
-    for (const other of films) if (other !== video) other.pause();
+for (const launch of launches) {
+  launch.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (activePlayer) activePlayer.frame.replaceWith(activePlayer.launch);
+    const frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + launch.dataset.youtubeId + '?autoplay=1&controls=1&playsinline=1';
+    frame.title = launch.getAttribute('aria-label');
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    launch.replaceWith(frame);
+    activePlayer = { frame, launch };
+    frame.focus();
   });
-  video.addEventListener('pointerdown', start, { once: true });
-  video.addEventListener('focus', start, { once: true });
-  if ('IntersectionObserver' in window) {
-    const nearby = new IntersectionObserver(entries => {
-      if (entries.some(entry => entry.isIntersecting)) {
-        start();
-        nearby.disconnect();
-      }
-    }, { rootMargin: '240px' });
-    nearby.observe(video);
-  } else {
-    start();
-  }
 }
-
-films.forEach(setupFilm);

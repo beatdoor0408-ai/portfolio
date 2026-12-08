@@ -37,3 +37,8 @@
 @media(prefers-reduced-motion:no-preference) and (hover:hover){
  .next-stories>a>span{transition:transform .25s ease}.next-stories>a:hover>span{transform:translate(3px,-3px)}
 }
+
+.music-films .film-launch,.music-films iframe{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/9;background:#171513;border:0}
+.music-films .film-launch img{display:block;width:100%;height:100%;object-fit:cover}
+.film-launch span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:#191714de;color:#fff;display:grid;place-items:center;width:48px;height:48px;padding-left:3px}
+.music-films figcaption{flex-wrap:wrap;gap:.25rem 1rem}.music-films figcaption a{text-decoration:underline;text-underline-offset:3px}
