@@ -1,0 +1,71 @@
+@font-face {
+  font-family: Portfolio Manrope;
+  src: url("assets/manrope.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+.festival-index,.festival-story{font-family:"Portfolio Manrope",Manrope,Arial,sans-serif}
+.festival-index{padding:clamp(48px,7vw,100px) 0 0;scroll-margin-top:70px}
+.work-heading{max-width:1440px;margin:0 auto 24px;padding:0 5vw;font-size:clamp(28px,4vw,58px);line-height:1.05;letter-spacing:-.055em}
+.festival-cover{display:flex;position:relative;isolation:isolate;overflow:hidden;align-items:flex-end;color:#fff;text-decoration:none;min-height:clamp(345px,40vw,580px);scroll-margin-top:76px}
+.festival-cover .cover-art,.festival-cover .cover-art::after{position:absolute;inset:0;z-index:-1}
+.cover-art img{display:block;width:100%;height:100%;object-fit:cover}
+.cover-type{width:100%;max-width:1440px;margin:auto auto 0;padding:clamp(32px,5.3vw,86px)}
+.cover-type h1,.cover-type h2{font-family:"Portfolio Manrope",Arial,sans-serif;font-size:clamp(64px,7.9vw,126px);font-weight:800;letter-spacing:-.072em;line-height:.96;margin:0;text-wrap:balance}
+.cover-meta{font-size:clamp(13px,1.15vw,19px);font-weight:600;margin:0 0 clamp(12px,1.7vw,26px);letter-spacing:.035em}.cover-meta span{opacity:.65;margin:0 .35em}
+.cover-open{position:absolute;right:4.4vw;top:32px;font-family:Arial,sans-serif;font-size:34px;font-weight:400;line-height:1}
+.festival-index .festival-cover:focus-visible{outline:4px solid white;outline-offset:-8px}
+.case-action{display:inline-flex;align-items:center;gap:19px;min-height:44px;padding:9px 17px;margin-top:clamp(17px,1.8vw,28px);border:1px solid transparent;border-radius:30px;background:#f8f4ed;color:#201c20;font:700 15px/1.2 "Portfolio Manrope",Arial,sans-serif;letter-spacing:-.015em}
+.qingzhou .case-action{background:#211c24;color:#fff5ea}.case-action>span{font:21px/1 Arial,sans-serif}
+.festival-index .festival-cover:focus-visible .case-action{outline:2px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){.case-action>span{transition:transform .25s ease}.festival-index .festival-cover:hover .case-action>span{transform:translateX(4px)}}
+.festival-cover.qingzhou{background:#ff703b;color:#201b24}
+.qingzhou .cover-art{left:auto;width:40%;display:grid;place-items:center;background:#201b24}
+.qingzhou .cover-art img{height:87%;width:78%;object-fit:contain;transform:rotate(5deg);filter:drop-shadow(8px 12px 12px #0007)}
+.qingzhou .cover-open{color:white}.qingzhou .cover-type{margin-block:auto;padding-right:40%}
+.mjfc .cover-art img{object-position:50% 44%}
+.mjfc .cover-art::after{content:"";z-index:0;background:linear-gradient(90deg,rgba(18,8,26,.04) 18%,rgba(19,8,31,.28) 47%,rgba(17,4,28,.89) 100%)}
+.mjfc .cover-type{padding-left:47%;padding-right:3vw}.mjfc .cover-meta{color:#f3d9ff}
+.carnival .cover-art img{object-position:50% 50%}
+.carnival .cover-art::after{content:"";z-index:0;background:linear-gradient(90deg,rgba(5,17,35,.93),rgba(5,17,34,.71) 35%,rgba(12,11,35,.02) 80%)}
+.carnival .cover-meta{color:#f3dfac}
+.festival-index+.supporting-entry{padding-top:clamp(45px,6vw,96px)}
+.festival-story{background:white;color:#211f1d;padding:0;--rule:#ddd6cf;--orange:#a34612}
+.festival-story .chapter,.festival-story .reader-bottom{width:min(1180px,89%);margin:auto}
+.chapter{padding:clamp(46px,5.8vw,86px) 0;scroll-margin-top:76px}
+.chapter+.chapter{border-top:1px solid var(--rule)}
+.chapter h2{font-size:clamp(38px,4.4vw,69px);line-height:1.02;letter-spacing:-.058em;margin:0 0 .48em;max-width:19em}
+.chapter h3{font-size:clamp(20px,1.7vw,28px);font-weight:750;letter-spacing:-.04em;line-height:1.18;margin:1.2em 0 .45em}
+.chapter p,.chapter dd{font-size:clamp(16px,1.38vw,21px);line-height:1.48;letter-spacing:-.018em;margin:.55em 0}
+.chapter p{max-width:68ch}.chapter .chapter-lead{max-width:60ch;font-size:clamp(21px,2vw,30px);letter-spacing:-.037em;margin:0 0 1.1em}
+.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(26px,4vw,64px);margin:26px 0}
+.story-grid.uneven{grid-template-columns:1fr 1.65fr}.story-grid>div{min-width:0}.story-grid>div>:first-child{margin-top:0}
+.chapter figure{margin:0}.chapter figure img,.chapter img.map{display:block;width:100%;height:auto}.chapter figcaption,.chapter .source-note{color:#625b54;font-size:14px;line-height:1.4;margin:10px 0 0}.chapter figcaption b{display:block;color:#211f1d;font-size:17px;font-weight:750}
+.chapter .role-note{border-left:3px solid #eb6c20;padding:3px 0 3px 20px;margin:24px 0}.role-note h3,.role-note p{margin:0}.role-note p{margin-top:8px}
+.chapter .table-wrap{margin:16px 0;overflow:auto}.chapter table{width:100%;border-collapse:collapse;font-size:clamp(14px,1.15vw,18px);font-variant-numeric:tabular-nums}.chapter th,.chapter td{border-bottom:1px solid var(--rule);text-align:left;padding:9px 10px}.chapter th{background:#f4f1ec;font-weight:750}.chapter tr>*:first-child{padding-left:8px}
+.chapter .big-stat,.chapter .stat-line,.reach strong{font-size:clamp(48px,6vw,94px);line-height:1.03;letter-spacing:-.07em;color:#c64d08;font-weight:800;margin:0}
+.chapter .stat-line{font-size:clamp(30px,3.2vw,47px);margin:12px 0}.artist-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.artist-strip img{aspect-ratio:1.55;object-fit:cover}
+.pitch{max-width:410px;text-align:center;margin-top:18px;background:#f5f1ea;border-radius:10px;padding:10px;color:#322f2a;font-size:15px}.pitch div{background:#dfd5c6;margin-bottom:3px;padding:4px}.pitch b{display:block;margin:4px auto 0;background:#55504c;color:#fff;width:42%;padding:4px}
+.lineup{margin:16px 0 26px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(133px,1fr));list-style:none;gap:14px 8px}.lineup li{border-top:3px solid #f47a30;padding:6px 2px 0;font-size:15px}.lineup span{display:block;color:#635b54;font-size:13px;margin-top:3px}
+.fact-list{margin:14px 0}.fact-list>div{display:grid;grid-template-columns:minmax(115px,1fr) 2.4fr;gap:15px;border-top:1px solid var(--rule);padding:10px 0}.fact-list dt{font-weight:750}.chapter .fact-list dd{font-size:16px;margin:0}
+.reach{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.reach>b{font-size:clamp(28px,3vw,48px);letter-spacing:-.05em}.reach>div{margin-left:auto;border-left:2px solid #f17c27;padding-left:18px;font-weight:700}.reach small{display:block;font-size:13px;color:#645b53}
+.chart-rows>div{display:grid;grid-template-columns:1fr 1.4fr auto;gap:12px;align-items:center;margin:12px 0;font-size:15px}.chart-rows i{display:block;height:8px;border-radius:4px;background:#eee9e2}.chart-rows i i{background:#e46820}.chart-rows span{font-variant-numeric:tabular-nums}
+.chapter blockquote{margin:22px 0;border-left:3px solid #d66019;padding:10px 0 12px 23px;font:clamp(24px,2.6vw,39px)/1.25 Georgia,serif;letter-spacing:-.025em;background:transparent}.chapter cite{display:block;margin-top:12px;font:14px/1.45 "Portfolio Manrope",Arial,sans-serif;letter-spacing:0;color:#615950}
+.night-bill{margin-top:26px}.night{display:grid;grid-template-columns:minmax(100px,.48fr) 3fr;border-top:1px solid var(--rule);gap:18px;padding:15px 0}.night h3{margin:0}.bill-artists{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px}.bill-artists img{height:clamp(85px,13vw,174px);object-fit:cover}.bill-artists figcaption{font-size:16px;color:inherit;font-weight:700}.night-bill~figure{margin-top:24px;max-width:860px}
+.plot-scroll{overflow-x:auto;margin:18px 0}.plot-scroll img{display:block;width:100%;min-width:620px}.chapter img.map{max-width:340px;margin-top:12px}
+.festival-story .reader-bottom{padding:24px 0 40px}
+.fado-pair{display:grid;grid-template-columns:1.3fr 1fr;gap:5px;aspect-ratio:1.5}.chapter .fado-pair img{width:100%;height:100%;min-height:0;object-fit:cover}
+@media(min-width:761px) and (max-width:1060px){.qingzhou .cover-type h1,.qingzhou .cover-type h2,.mjfc .cover-type h1,.mjfc .cover-type h2{font-size:7vw}}
+@media(max-width:760px){
+ .festival-cover{min-height:365px;scroll-margin-top:62px}.cover-type{padding:25px 6%}.cover-type h1,.cover-type h2{font-size:clamp(42px,10vw,70px)}.cover-open{top:18px;right:6%;font-size:24px}.cover-meta{font-size:12px;letter-spacing:0}
+ .qingzhou .cover-art{width:37%}.qingzhou .cover-art img{height:84%;width:93%}.qingzhou .cover-type{padding-left:5%;padding-right:33%}.qingzhou .cover-type h1,.qingzhou .cover-type h2{font-size:clamp(35px,8.1vw,56px)}
+ .mjfc .cover-type{padding-left:6%}.mjfc .cover-art img{object-position:43% 35%}.mjfc .cover-art::after{background:linear-gradient(0deg,#190f25f2,rgba(20,10,30,.05) 89%)}.carnival .cover-art::after{background:linear-gradient(0deg,#10152aee,rgba(14,17,28,.05) 86%)}
+ .festival-story .chapter,.festival-story .reader-bottom{width:89%}.chapter{scroll-margin-top:62px}.story-grid,.story-grid.uneven{grid-template-columns:1fr;gap:22px;margin:19px 0}
+ .artist-strip{gap:7px}.artist-strip figcaption{font-size:12px}.artist-strip figcaption b{font-size:14px}.reach{gap:8px}.reach>div{width:100%;margin-top:12px}
+ .chapter .fact-list dd{font-size:15px}.fact-list>div{grid-template-columns:1fr 1.65fr}.night{display:block}.night h3{margin-bottom:9px}.bill-artists{gap:6px}.bill-artists figcaption{font-size:13px}.chart-rows>div{gap:6px}
+}
+@media(prefers-reduced-motion:no-preference){
+ @media(hover:hover){.festival-index .cover-art img,.festival-index .cover-open{transition:transform .55s ease-out}.festival-index a.festival-cover:hover .cover-art img{transform:scale(1.035)}.festival-index a.qingzhou:hover .cover-art img{transform:rotate(3deg) scale(1.04)}.festival-index a.festival-cover:hover .cover-open{transform:translate(3px,-3px)}}
+ .chapter h2.arriving{animation:chapter-arrival .49s ease-out both}
+ @keyframes chapter-arrival{from{opacity:.55;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+}
